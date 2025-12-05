@@ -19,6 +19,13 @@ target/
 *.iml
 *.ipr
 
+# Eclipse workspace metadata (never commit)
+.metadata/
+
+# SonarLint local cache/config
+.sonarlint/
+
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
